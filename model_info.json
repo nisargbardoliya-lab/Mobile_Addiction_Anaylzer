@@ -1,0 +1,51 @@
+{
+  "model_name": "Logistic Regression",
+  "problem_type": "classification",
+  "features": [
+    "Daily_Screen_Time_Hours",
+    "Social_Media_Hours",
+    "Gaming_Hours",
+    "Productivity_Hours",
+    "Number_of_App_Opens",
+    "Notifications_Received",
+    "Night_Usage_Times",
+    "Age",
+    "Number_of_Apps_Installed",
+    "Weekly_Avg_Usage_Hours"
+  ],
+  "target": "Addiction_Level",
+  "results": {
+    "Random Forest": {
+      "accuracy": 88.5,
+      "cv_mean": 80.8,
+      "cv_std": 2.01,
+      "training_time": "7.383s"
+    },
+    "Gradient Boosting": {
+      "accuracy": 90.5,
+      "cv_mean": 84.0,
+      "cv_std": 1.38,
+      "training_time": "11.216s"
+    },
+    "Logistic Regression": {
+      "accuracy": 98.0,
+      "cv_mean": 97.5,
+      "cv_std": 1.45,
+      "training_time": "0.155s"
+    },
+    "KNN": {
+      "accuracy": 77.5,
+      "cv_mean": 79.2,
+      "cv_std": 2.62,
+      "training_time": "0.117s"
+    }
+  },
+  "best_score": 98.0,
+  "total_training_time": "18.969s",
+  "dataset_shape": [
+    1000,
+    11
+  ],
+  "n_estimators": 100,
+  "max_depth": 9
+}
